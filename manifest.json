@@ -1,0 +1,16 @@
+{
+  "name": "Calculadora de Accidentes",
+  "organization": "Tu Organización",
+  "description": "Calculadora con fórmula específica para accidentes.",
+  "logoUrl": "https://www.gstatic.com/images/icons/material/system/2x/calculate_black_24dp.png",
+  "reportId": "calc_accidentes",
+  "devMode": true,
+  "components": {
+    "accident_calculator": {
+      "name": "Calculadora de Accidentes",
+      "description": "Calcula número de accidentes según la fórmula: (Accidentes periodo × Objetivo frecuencia) / Frecuencia.",
+      "iconUrl": "https://www.gstatic.com/images/icons/material/system/2x/calculate_black_24dp.png",
+      "jsFile": "index.js"
+    }
+  }
+}
